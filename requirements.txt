@@ -1,0 +1,22 @@
+# ============================================================
+# requirements.txt
+# Install: pip install -r requirements.txt
+# ============================================================
+
+torch>=2.0.0
+torchvision>=0.15.0
+Pillow>=9.0.0
+numpy>=1.23.0
+scikit-learn>=1.2.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+thop>=0.1.1           # FLOPs measurement
+
+# ── CUDA Installation ────────────────────────────────────────
+# Pilih sesuai versi driver GPU kalian:
+#
+# CUDA 11.8:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+#
+# CUDA 12.1:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
